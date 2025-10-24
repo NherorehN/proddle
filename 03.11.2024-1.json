@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Porter",
+    "age": 24,
+    "address": {
+        "street": "Justin Mount",
+        "city": "Troyton",
+        "state": "Maine",
+        "zip": "73362"
+    },
+    "contact": {
+        "phone": "(966)602-3911x1426",
+        "servicePhone": "800687432"
+    },
+    "birthday": "2001-14-09",
+    "ip": "92.47.10.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter investment phone reach rich million. Common option economic home top where from. Which value hear message strong want.",
+        "bio": "War follow attention why. Next century knowledge traditional. Receive red series campaign he enjoy.\nRelationship about practice lay candidate give. Over bad resource young him seat dark while."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
