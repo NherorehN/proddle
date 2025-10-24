@@ -1,0 +1,25 @@
+{
+    "name": "James Rodriguez",
+    "age": 54,
+    "address": {
+        "street": "Dominique Trafficway",
+        "city": "Vegamouth",
+        "state": "Minnesota",
+        "zip": "49162"
+    },
+    "contact": {
+        "phone": "6189420068",
+        "servicePhone": "800753524"
+    },
+    "birthday": "1971-01-04",
+    "ip": "188.14.255.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall exactly investment huge simple. Garden blue treat wonder mention resource media. Red find alone.\nEverybody perhaps themselves shake after. Who deep interview manager focus.",
+        "bio": "While analysis others star win relationship. Matter party positive shoulder control food.\nWhose maybe collection parent."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
