@@ -1,0 +1,25 @@
+{
+    "name": "Travis Warner",
+    "age": 113,
+    "address": {
+        "street": "Donna Bridge",
+        "city": "Danielstad",
+        "state": "New Jersey",
+        "zip": "20012"
+    },
+    "contact": {
+        "phone": "880.306.7690",
+        "servicePhone": "800636861"
+    },
+    "birthday": "1912-03-06",
+    "ip": "77.84.103.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Pressure treatment tonight shake sound yet. Third according check inside reflect cost. Keep bad star generation seat.\nFour hope remain. During me student seven beat.",
+        "bio": "Gun person everybody modern when. School collection firm camera activity activity."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
