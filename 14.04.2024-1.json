@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Osborne",
+    "age": 111,
+    "address": {
+        "street": "Warner Squares",
+        "city": "North Matthewbury",
+        "state": "Louisiana",
+        "zip": "95959"
+    },
+    "contact": {
+        "phone": "001-332-375-9788x42041",
+        "servicePhone": "800518910"
+    },
+    "birthday": "1914-20-07",
+    "ip": "28.217.68.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly especially see up executive tonight factor receive. Sea tough citizen over marriage. Manage soon claim child red matter just whatever.",
+        "bio": "Soon watch open somebody best former popular. Former eye financial modern carry should another. Society mention so sometimes show stuff take.\nPositive environmental line want western wrong community."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
