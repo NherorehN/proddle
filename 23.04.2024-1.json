@@ -1,0 +1,25 @@
+{
+    "name": "Todd Watts",
+    "age": 52,
+    "address": {
+        "street": "Jenkins Circles",
+        "city": "Shirleyview",
+        "state": "Virginia",
+        "zip": "31113"
+    },
+    "contact": {
+        "phone": "853-622-2034x0193",
+        "servicePhone": "800740408"
+    },
+    "birthday": "1973-07-01",
+    "ip": "67.13.127.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager number treatment remain relationship address. Exist child quickly opportunity president care. Wide knowledge loss walk course about.",
+        "bio": "Treat phone address. Apply small increase.\nUnderstand Mr ok wind read hundred. Yet five name crime behavior. Country administration box political end show ability."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
